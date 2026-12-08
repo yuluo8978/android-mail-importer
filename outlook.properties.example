@@ -1,0 +1,3 @@
+# Copy to outlook.properties (gitignored) to enable Outlook OAuth login.
+outlookClientId=
+outlookRedirectPath=
